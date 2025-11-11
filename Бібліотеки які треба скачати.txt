@@ -1,0 +1,9 @@
+Бібліотаки які треба скачати для працювання коду:
+os
+sqlite3
+logging
+datetime
+timedelta
+date
+python-dotenv
+python-telegram-bot
